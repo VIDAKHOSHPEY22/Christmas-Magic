@@ -21,14 +21,20 @@ import {
   DrawingUtils
 } from '@mediapipe/tasks-vision';
 
+// --- Local Asset Paths ---
+const BASE_URL = import.meta.env.BASE_URL;
+
+const getAssetPath = (path: string) =>
+  `${BASE_URL}${path.replace(/^\/+/, '')}`;
+
 // --- Photo List ---
 const TOTAL_NUMBERED_PHOTOS = 31;
 
 const bodyPhotoPaths = [
-  '/photos/top.jpg',
+  getAssetPath('photos/top.jpg'),
   ...Array.from(
     { length: TOTAL_NUMBERED_PHOTOS },
-    (_, i) => `/photos/${i + 1}.jpg`
+    (_, i) => getAssetPath(`photos/${i + 1}.jpg`)
   )
 ];
 
@@ -962,7 +968,6 @@ const GestureController = ({
     let candidateSince = 0;
     let activeGesture = '';
 
-
     const resetGesture = () => {
       candidateGesture = '';
       candidateSince = 0;
@@ -1043,7 +1048,6 @@ const GestureController = ({
 
         if (results.landmarks.length > 0) {
           const landmarks = results.landmarks[0];
-
 
           // Stable palm center: wrist and four MCP joints.
           const palmX = (
@@ -1178,8 +1182,7 @@ const GestureController = ({
 
         const modelOptions = {
           baseOptions: {
-            modelAssetPath:
-              'https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task',
+            modelAssetPath: getAssetPath('models/gesture_recognizer.task'),
             delegate: 'GPU' as const
           },
           runningMode: 'VIDEO' as const,
