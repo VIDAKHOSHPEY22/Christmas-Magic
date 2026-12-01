@@ -1,3 +1,4 @@
+
 # 🎄 Christmas Magic
 
 ### An Interactive 3D Christmas Experience with Hand Tracking
@@ -12,13 +13,27 @@ This project builds on an existing open-source Christmas tree project. I've work
 
 It's still a work in progress, and there's plenty of room to make it better.
 
+---
+
 ## ✨ Take a Look
 
-![Christmas Magic Demo](public/demo.gif)
+<p align="center">
+  <img src="public/pic7.png" width="100%" alt="Christmas Magic — Main Showcase" />
+</p>
+
+<p align="center">
+  <img src="public/pic4.png" width="100%" alt="Christmas Magic — Hand Controlled Interaction" />
+</p>
+
+<p align="center">
+  <img src="public/demo.gif" width="100%" alt="Christmas Magic Animated Demo" />
+</p>
 
 *Move your hands and see what happens.*
 
 🎬 [Watch the Full Demo](public/Demo-final.mp4)
+
+---
 
 ## 🎁 What Can You Do?
 
@@ -29,6 +44,8 @@ It's still a work in progress, and there's plenty of room to make it better.
 - **Run Models Locally:** Hand-tracking model assets are included locally instead of relying on remote model loading.
 - **Draw with Your Hands:** Switch to Living Canvas and use your hand movements to create drawings.
 - **Try Two Different Experiences:** Explore the Christmas tree or spend some time creating something on the canvas.
+
+---
 
 ## 🖐️ Two Experiences, One Project
 
@@ -44,15 +61,53 @@ Living Canvas turns your hand into a drawing tool. You can move your hand in fro
 
 There's plenty of potential to expand this part with more colors, brushes, and creative tools.
 
+---
+
 ## 🖼️ Screenshots
 
-| Christmas Experience | Interactive Environment |
-|:---:|:---:|
-| ![Preview 1](public/pic1.png) | ![Preview 2](public/pic2.png) |
-| ![Preview 3](public/pic3.png) | ![Preview 4](public/pic4.png) |
-| ![Preview 5](public/pic5.png) | ![Preview 6](public/pic6.png) |
+### Christmas Experience
 
-![Additional Preview](public/pic7.png)
+<p align="center">
+  <img src="public/pic1.png" width="100%" alt="Christmas Magic — Christmas Experience" />
+</p>
+
+### Interactive Environment
+
+<p align="center">
+  <img src="public/pic2.png" width="100%" alt="Christmas Magic — Interactive Environment" />
+</p>
+
+### 3D Christmas Scene
+
+<p align="center">
+  <img src="public/pic3.png" width="100%" alt="Christmas Magic — 3D Scene" />
+</p>
+
+### Hand Interaction
+
+<p align="center">
+  <img src="public/pic4.png" width="100%" alt="Christmas Magic — Hand Interaction" />
+</p>
+
+### Creative Experience
+
+<p align="center">
+  <img src="public/pic5.png" width="100%" alt="Christmas Magic — Creative Experience" />
+</p>
+
+### 3D Interaction
+
+<p align="center">
+  <img src="public/pic6.png" width="100%" alt="Christmas Magic — Interactive 3D Environment" />
+</p>
+
+### Additional Preview
+
+<p align="center">
+  <img src="public/pic7.png" width="100%" alt="Christmas Magic — Additional Preview" />
+</p>
+
+---
 
 ## 🛠️ Built With
 
@@ -65,6 +120,8 @@ There's plenty of potential to expand this part with more colors, brushes, and c
 | React Three Fiber | 3D rendering with React |
 | Hand Tracking | Hand detection and interaction |
 | Webcam API | Camera access |
+
+---
 
 ## 🚀 Run It Locally
 
@@ -107,6 +164,8 @@ Open the local URL provided by Vite and allow camera access when prompted.
 
 **A small tip:** Good lighting and keeping your hand visible in the camera frame can make tracking more reliable.
 
+---
+
 ## 📁 Project Structure
 
 ```text
@@ -129,6 +188,8 @@ Christmas-Magic/
 └── README.md
 ```
 
+---
+
 ## ⚠️ A Few Things to Keep in Mind
 
 Hand tracking can behave differently depending on your camera and environment.
@@ -141,6 +202,8 @@ Hand tracking can behave differently depending on your camera and environment.
 - **Allow camera access:** Your browser needs permission to use the webcam.
 
 These are also some of the areas where future improvements would be valuable.
+
+---
 
 ## 💡 What Could Be Better?
 
@@ -158,6 +221,8 @@ There are plenty of things I'd like to explore next. Some are small improvements
 - [ ] More experiences that go beyond the Christmas tree.
 
 **Have an idea I haven't thought of? I'd genuinely love to see it.**
+
+---
 
 ## 🤝 Want to Make It Better?
 
@@ -177,6 +242,8 @@ Found a bug? Have a feature request? Feel free to open an issue and share your t
 
 I'm especially interested in ideas involving computer vision, gesture recognition, Three.js, and creative browser experiences.
 
+---
+
 ## 🌱 Original Project & Credits
 
 This project is based on the original work by [@moleculemmeng020425](https://github.com/moleculemmeng020425).
@@ -195,6 +262,8 @@ You can find the original project here:
 
 Credit goes to the original creator for the initial implementation. This repository is an adaptation with additional features and modifications.
 
+---
+
 ## 📜 License
 
 This project is distributed under the **MIT License**.
@@ -202,6 +271,8 @@ This project is distributed under the **MIT License**.
 It builds upon the original project, which is also licensed under MIT. The original copyright and license notices should be preserved when redistributing the project.
 
 See the [LICENSE](LICENSE) file for details.
+
+---
 
 ## ⭐ If You Like It
 
